@@ -1,0 +1,14 @@
+# ACME Smart Toaster User Manual
+
+Welcome to your new ACME Smart Toaster, the world's first AI-powered toaster!
+
+## Features
+- 10 different browning levels for the perfect crunch.
+- Built-in crumb tray for easy cleaning.
+- Wi-Fi connectivity: Start your toast from the ACME mobile app.
+
+## Troubleshooting
+If your toaster becomes unresponsive, you can perform a factory reset. To reset the toaster, press and hold the 'Bagel' and 'Defrost' buttons simultaneously for 5 seconds until the LED light blinks red.
+
+## Warranty
+The ACME Smart Toaster comes with a 2-year warranty covering all manufacturing defects. Water damage and intentional destruction are not covered.
